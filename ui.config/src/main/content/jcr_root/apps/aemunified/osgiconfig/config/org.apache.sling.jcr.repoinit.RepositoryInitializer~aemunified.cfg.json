@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/aemunified",
+        "create path (nt:unstructured) /content/dam/aemunified/jcr:content",
+        "set properties on /content/dam/aemunified/jcr:content\n  set cq:conf{String} to /conf/aemunified\n  set jcr:title{String} to \"Aemunified\"\nend"
+    ]
+}
